@@ -1,0 +1,49 @@
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: black;
+}
+
+.slike {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+img {
+    width: 10rem;
+    height: auto;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+.resetBrojaca {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 8px;
+    background-color: #001f4d;
+    color: #FFD700;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#ukKlikova {
+    font-size: 1.4rem;
+    color: red;
+    font-weight: bold;
+}
+
+#pom {
+    font-weight: bold;
+}
